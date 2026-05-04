@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meme Caption Generator</title>
+    <link rel="stylesheet" href="meme.css">
+</head>
+<body>
+
+    <header>
+        <h1>Meme Caption Generator</h1>
+    </header>
+
+    <main>
+
+        <section class="controls">
+            <label for="memeSelect">Choose a Meme Template:</label>
+            <select id="memeSelect">
+                <option value="meme1.jpg">Meme 1</option>
+                <option value="meme2.jpg">Meme 2</option>
+                <option value="meme3.jpg">Meme 3</option>
+            </select>
+
+            <label for="topText">Top Text:</label>
+            <input type="text" id="topText" placeholder="Enter top caption">
+
+            <label for="bottomText">Bottom Text:</label>
+            <input type="text" id="bottomText" placeholder="Enter bottom caption">
+
+            <button id="generateBtn">Generate Meme</button>
+        </section>
+
+        <!-- Meme Preview -->
+        <section class="meme-preview">
+            <div id="memeContainer">
+                <img id="memeImage" src="meme1.jpg" alt="Meme Template">
+                <span id="topCaption" class="caption top"></span>
+                <span id="bottomCaption" class="caption bottom"></span>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="meme.js"></script>
+</body>
+</html>
